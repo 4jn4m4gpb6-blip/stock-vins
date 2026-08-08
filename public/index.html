@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock de vin — Editeur</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login-screen" class="screen">
+    <div class="card">
+      <h1>🍷 Stock de vin</h1>
+      <p class="subtitle">Connexion requise</p>
+      <input type="password" id="password-input" placeholder="Mot de passe" autofocus>
+      <button id="login-btn">Se connecter</button>
+      <p id="login-error" class="error"></p>
+    </div>
+  </div>
+
+  <div id="editor-screen" class="screen hidden">
+    <div class="topbar">
+      <h1>🍷 Gestion du stock de vin</h1>
+      <button id="logout-btn" class="secondary">Deconnexion</button>
+    </div>
+
+    <div class="card">
+      <div id="wine-list"></div>
+      <button id="add-wine-btn" class="secondary">+ Ajouter un vin</button>
+    </div>
+
+    <div class="actions">
+      <button id="save-btn">Sauvegarder localement</button>
+      <button id="push-btn" class="primary">Mettre a jour Discord</button>
+    </div>
+
+    <p id="status-msg"></p>
+
+    <details class="setup-details">
+      <summary>Premiere utilisation ? (creer le message Discord)</summary>
+      <p>Si tu n'as pas encore de message Discord a mettre a jour, clique ici pour en creer un nouveau a partir du stock actuel.</p>
+      <button id="create-msg-btn" class="secondary">Creer le message Discord</button>
+      <p id="create-msg-result"></p>
+    </details>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
